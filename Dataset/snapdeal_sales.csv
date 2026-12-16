@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Sales,Profit,City,State,Status
+SD1001,Shoes,Footwear,2,4500,900,Prayagraj,Uttar Pradesh,Delivered
+SD1002,Watch,Accessories,1,1800,350,Lucknow,Uttar Pradesh,Delivered
+SD1003,Shirt,Fashion,3,2100,600,Delhi,Delhi,Delivered
+SD1004,Mobile,Electronics,1,12000,1500,Mumbai,Maharashtra,Delivered
+SD1005,Bag,Fashion,2,1800,300,Jaipur,Rajasthan,Returned
+SD1006,Earbuds,Electronics,1,2200,570,Pune,Maharashtra,Delivered
+SD1007,Jeans,Fashion,2,3000,800,Kolkata,West Bengal,Delivered
+SD1008,Bedsheet,Home,1,1000,260,Chennai,Tamil Nadu,Delivered
+SD1009,Sneakers,Footwear,1,1900,480,Bengaluru,Karnataka,Delivered
+SD1010,Mixer,Home Appliances,1,3500,850,Hyderabad,Telangana,Delivered
