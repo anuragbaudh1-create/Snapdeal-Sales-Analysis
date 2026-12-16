@@ -1,0 +1,24 @@
+
+1. Total Sales
+
+Total Sales = SUM(Sales[Sales])
+
+2. Total Profit
+
+Total Profit = SUM(Sales[Profit])
+
+3. Total Orders
+
+Total Orders = DISTINCTCOUNT(Sales[Order_ID])
+
+4. Total Quantity
+
+Total Quantity = SUM(Sales[Quantity])
+
+5. Average Sales
+
+Average Sales = DIVIDE([Total Sales], [Total Orders], 0)
+
+6. Profit Margin
+
+Profit Margin = DIVIDE([Total Profit], [Total Sales], 0) * 100
